@@ -2,7 +2,7 @@
 
 **Team Name:** Vertex Team
 **Product Owner (contact):** nabuzaida1@smail.ucas.edu.ps
-**Submission Date:** December 21, 2026
+**Submission Date:** December 1, 2026
 **GitHub Repository:** https://github.com/nour-abuzaida/madinati-app
 
 ## Team Members
